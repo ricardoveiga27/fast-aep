@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "72895068380",
+    "project_id": "fastaep",
+    "storage_bucket": "fastaep.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:72895068380:android:a724b2b2ca5cdbbced9c19",
+        "android_client_info": {
+          "package_name": "com.ricardoveiga.fastaep"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDFkAda8UHCnUsCZoS4_ExYoOxex7qohfQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

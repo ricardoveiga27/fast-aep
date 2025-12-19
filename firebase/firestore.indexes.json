@@ -1,0 +1,108 @@
+{
+  "indexes": [
+    {
+      "collectionGroup": "empresas",
+      "queryScope": "COLLECTION",
+      "fields": [
+        {
+          "fieldPath": "userCreate",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "razaoSocial",
+          "order": "ASCENDING"
+        }
+      ]
+    },
+    {
+      "collectionGroup": "checklist_aplicados",
+      "queryScope": "COLLECTION",
+      "fields": [
+        {
+          "fieldPath": "resultado.setor.uid",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "resultado.modeloRef",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "resultado.created",
+          "order": "DESCENDING"
+        }
+      ]
+    },
+    {
+      "collectionGroup": "checklist_modelos",
+      "queryScope": "COLLECTION",
+      "fields": [
+        {
+          "fieldPath": "modelo.createRef",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "modelo.isPublic",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "modelo.created",
+          "order": "DESCENDING"
+        }
+      ]
+    },
+    {
+      "collectionGroup": "empresas",
+      "queryScope": "COLLECTION",
+      "fields": [
+        {
+          "fieldPath": "userAccess",
+          "arrayConfig": "CONTAINS"
+        },
+        {
+          "fieldPath": "razaoSocial",
+          "order": "ASCENDING"
+        }
+      ]
+    },
+    {
+      "collectionGroup": "users",
+      "queryScope": "COLLECTION",
+      "fields": [
+        {
+          "fieldPath": "uid",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "display_name",
+          "order": "ASCENDING"
+        }
+      ]
+    },
+    {
+      "collectionGroup": "logs",
+      "queryScope": "COLLECTION",
+      "fields": [
+        {
+          "fieldPath": "userRef",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "createdAt",
+          "order": "DESCENDING"
+        }
+      ]
+    }
+  ],
+  "fieldOverrides": [
+    {
+      "collectionGroup": "fcm_tokens",
+      "fieldPath": "fcm_token",
+      "indexes": [
+        {
+          "order": "ASCENDING",
+          "queryScope": "COLLECTION_GROUP"
+        }
+      ]
+    }
+  ]
+}
